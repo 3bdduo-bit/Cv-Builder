@@ -13,5 +13,5 @@ export default defineConfig({
     }),
     tailwindcss()
   ],
-  base: "/Cv-Builder/",
+  base: process.env.NODE_ENV === 'production' && !process.env.VERCEL ? "/Cv-Builder/" : "/",
 });
